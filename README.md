@@ -37,6 +37,7 @@ Projeto utilizado como desafio técnico em processo de seleção.
 
 ## 📁 Estrutura do Projeto
 
+```
 .
 ├── data/
 │   └── pib_municipio_2010_a_2018.txt           # Dados de entrada
@@ -44,3 +45,4 @@ Projeto utilizado como desafio técnico em processo de seleção.
 │   └── notebook_questoes_respostas.ipynb        # Análise e respostas
 ├── venv/                                         # Ambiente virtual Python
 └── README.md                                     # Este arquivo
+```
