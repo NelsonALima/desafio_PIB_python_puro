@@ -1,0 +1,10 @@
+# Ambiente Virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
